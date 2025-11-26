@@ -91,15 +91,15 @@ $items = $conn->query($item_sql);
         <td><?= number_format($total, 2) ?></td>
     </tr>
     <?php } ?>
-
-    <tr>
+    <tr class ="totes">
         <th colspan="3">Grand Total</th>
         <th><?= number_format($grand_total, 2) ?></th>
     </tr>
+
 </table>
 </section>
-
-<a href="orders_list.php" class="bor">Back to Orders</a>
-
+<div class ="bor">
+<a href="orders_list.php">Back to Orders</a>
+    </div>
 </body>
 </html>

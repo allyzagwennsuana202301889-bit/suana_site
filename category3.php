@@ -17,7 +17,7 @@
         <a href="add_customer.php">Register</a>
         <a href="manage_categories.php">Category</a>
         <a href="index.php">Home</a>
-        <a href="orders_list.php">Order List<table></table></a>
+        <a href="add_order.php">Order List<table></table></a>
       </div>
       <div class="nav-search">
         <input type="text" placeholder="Search">
@@ -53,7 +53,7 @@ if (isset($_POST['update'])) {
             WHERE product_id=$product_id";
 
     if ($conn->query($sql) === TRUE) {
-        header("Location: category2.php");
+        header("Location: category1.php");
         exit;
     } else {
         echo "Error: " . $conn->error;
@@ -81,7 +81,7 @@ if (isset($_POST['update'])) {
 </select>
 
 <button name="update" class = "update">Update</button>
-<a href = "category2.php" class ="back"> Back </a>
+<a href = "category1.php" class ="back"> Back </a>
 
 </form>
     </section>

@@ -85,6 +85,13 @@ html {
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
 }
 
+.info p{
+  font-family: Comic Sans MS, Comic Sans, cursive;
+}
+
+.info h1{
+  font-family: 'Courier New', Courier, monospace;
+}
 .result{
   justify-content: center;
   display: flex;
@@ -114,9 +121,18 @@ html {
     background-color: #f2f2f2;
 }
 
-
-
+.display tr.totes th{
+   background-color: #e6a771;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
 .bor{
+  justify-content: center;
+  display: flex;
+}
+
+.bor a{
     padding: 10px 18px;
     border: none;
     background: #2e5aac;
@@ -126,6 +142,6 @@ html {
     cursor: pointer;
     transition: .2s;
     text-decoration: none;
-    margin: 0px 15px;
+    transform: translate(500px,-450px);
 }
 
