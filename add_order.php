@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Create Order</title>
     <link rel="stylesheet" href="addorder.css">
 </head>
 <body>
@@ -16,7 +16,7 @@
       <div class="nav-links">
         <a href="add_customer.php">Register</a>
         <a href="manage_categories.php">Category</a>
-        <a href="category1.php">Products</a>
+        <a href="manage_product.php">Products</a>
         <a href="index.php">Home<table></table></a>
       </div>
       <div class="nav-search">
@@ -107,10 +107,10 @@ if (isset($_POST['place_order'])) {
         <br>
     <?php } ?>
 
-    <section class = "btns">
+    <div class = "btns">
     <button type="submit" name="place_order">Place Order</button>
     <a href="orders_list.php">Orders List</a>
-    </section>
+    </div>
 </form>
     </section>
 </body>

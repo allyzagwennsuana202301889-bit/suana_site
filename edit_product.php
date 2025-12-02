@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="cat3edit.css">
+    <link rel="stylesheet" href="edit_product.css">
 </head>
 <body>
          <div class="container">
@@ -53,7 +53,7 @@ if (isset($_POST['update'])) {
             WHERE product_id=$product_id";
 
     if ($conn->query($sql) === TRUE) {
-        header("Location: category1.php");
+        header("Location: manage_product.php");
         exit;
     } else {
         echo "Error: " . $conn->error;
@@ -81,7 +81,7 @@ if (isset($_POST['update'])) {
 </select>
 
 <button name="update" class = "update">Update</button>
-<a href = "category1.php" class ="back"> Back </a>
+<a href = "manage_product.php" class ="back"> Back </a>
 
 </form>
     </section>

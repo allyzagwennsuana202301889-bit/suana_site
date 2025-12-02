@@ -4,21 +4,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Homescreen</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <div class="container">
+    <div class="container">
     <nav class="nav">
       <div class="nav-logo">
         <h1>The Ins</h1>
+        <img src="clean logo1.png">
       </div>
       <div class="nav-links">
         <a href="add_customer.php">Register</a>
         <a href="manage_categories.php">Category</a>
-        <a href="category1.php">Products</a>
+        <a href="manage_product.php">Products</a>
         <a href="add_order.php">Order<table></table></a>
       </div>
       <div class="nav-search">

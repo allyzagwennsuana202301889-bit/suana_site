@@ -79,7 +79,7 @@ html {
 .info{
   justify-content: center;
   margin:20px 20px;
-  background: #ffffff;
+  background: #d4dee8;
   padding: 25px 30px;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
@@ -128,8 +128,9 @@ html {
     text-align: left;
 }
 .bor{
-  justify-content: center;
+  justify-content: right;
   display: flex;
+  transform: translate(-160px,-400px);
 }
 
 .bor a{
@@ -142,6 +143,6 @@ html {
     cursor: pointer;
     transition: .2s;
     text-decoration: none;
-    transform: translate(500px,-450px);
+   
 }
 

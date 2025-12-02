@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Create and Read Customer Data</title>
      <link rel="stylesheet" href="customer.css">
 </head>
 
@@ -17,7 +17,7 @@
       <div class="nav-links">
         <a href="index.php">Home</a>
         <a href="manage_categories.php">Category</a>
-        <a href="category1.php">Products</a>
+        <a href="manage_product.php">Products</a>
         <a href="add_order.php">Order<table></table></a>
       </div>
       <div class="nav-search">

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="cat1.css">
+    <title>Create and Read Products</title>
+    <link rel="stylesheet" href="manage_product.css">
 </head>
 <body>
          <div class="container">
@@ -40,7 +40,7 @@ if (isset($_POST['save'])) {
     $conn->query("INSERT INTO products(name, price, category_id)
                   VALUES ('$name', '$price', '$category_id')");
 
-    header("Location: category1.php");
+    header("Location: manage_product.php");
 }
 ?>
 
@@ -94,7 +94,7 @@ $result = $conn->query($sql);
         <td><?= $row['price'] ?></td>
         <td><?= $row['category_name'] ?></td>
         <td>
-            <a href="category3.php?product_id=<?= $row['product_id'] ?>">Edit</a>
+            <a href="edit_product.php?product_id=<?= $row['product_id'] ?>">Edit</a>
             <a href="delete_products.php?id=<?= $row['product_id'] ?>">Delete</a>
         </td>
     </tr>

@@ -80,7 +80,7 @@ html {
 .adod{
     width: 30%;
     margin: 30px 50px;
-    background: #ffffff;
+    background: white;
     padding: 25px 30px;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
@@ -88,8 +88,8 @@ html {
 
 .prord{
     width: 40%;
-    margin: -540px 750px;
-    background: #ffffff;
+    margin: -535px 750px;
+    background: white;
     padding: 25px 30px;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
@@ -127,9 +127,11 @@ html {
 }
 
 .btns{
-  transform: translate(300px, 120px);
-
+  transform: translate(0px, 140px);
+  justify-content: right;
+  display: flex;
 }
+
 .btns button,.btns a {
     padding: 10px 18px;
     border: none;
@@ -141,6 +143,7 @@ html {
     transition: .2s;
     text-decoration: none;
     margin: 0px 15px;
+    
 }
 
 .btns button:hover,.btns a:hover {
