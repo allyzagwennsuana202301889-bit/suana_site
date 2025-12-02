@@ -15,7 +15,7 @@
       </div>
       <div class="nav-links">
         <a href="add_customer.php">Register</a>
-        <a href="index.php">Home</a>
+        <a href="browse.html">Browse</a>
         <a href="manage_product.php">Products</a>
         <a href="add_order.php">Order <table></table></a>
       </div>

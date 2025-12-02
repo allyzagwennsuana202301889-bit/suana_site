@@ -17,7 +17,7 @@
         <a href="add_customer.php">Register</a>
         <a href="manage_categories.php">Category</a>
         <a href="manage_product.php">Products</a>
-        <a href="index.php">Home<table></table></a>
+        <a href="browse.html">Browse<table></table></a>
       </div>
       <div class="nav-search">
         <input type="text" placeholder="Search">
